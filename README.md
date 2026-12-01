@@ -1,3 +1,5 @@
+![AI Documentary Workflow banner](assets/banner.png)
+
 # AI Documentary Workflow
 
 **A model-agnostic Master Kit to make a documentary film, from research to final cut, in any LLM.**
