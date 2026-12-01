@@ -1,0 +1,350 @@
+{
+  "asset_types": [
+    {
+      "capture_method": "Search e-paper sites and Google Images. Download the PDF or screenshot the page. If download is blocked, use print-to-PDF or a browser screenshot. Read the PDF yourself and record the exact page for each cutting and photo.",
+      "filename_pattern_bn": "{{topic_bn}} {{source_bn}} {{date_bn}} {{headline_or_subject_bn}}",
+      "id": "01",
+      "inventory_category": "newspaper_cuttings",
+      "key": "newspaper_cuttings",
+      "name_bn": "সংবাদপত্রের কাটিং",
+      "name_en": "Newspaper / print cuttings, e-paper PDFs",
+      "notes": "Most vital asset. Printed newspaper photos are indispensable. Search intensely. Missing videos are acceptable; missing newspaper photos are not.",
+      "priority": "highest",
+      "rights_required": "Newspaper content is copyrighted. Mark needs_permission unless the paper is public domain or permission was granted. Never claim fair use without a note explaining why.",
+      "search_queries_bn": [
+        "{{topic_bn}}",
+        "{{topic_bn}} সংবাদপত্র",
+        "{{topic_bn}} প্রথম আলো",
+        "{{topic_bn}} পত্রিকার ছবি"
+      ],
+      "search_queries_en": [
+        "{{topic}} newspaper",
+        "{{topic}} newspaper photo",
+        "{{topic}} front page"
+      ],
+      "sources": [
+        "Prothom Alo (প্রথম আলো)",
+        "The Daily Star",
+        "Ittefaq (ইত্তেফাক)",
+        "Kaler Kantho (কালের কণ্ঠ)",
+        "Jugantor (যুগান্তর)",
+        "Samakal (সমকাল)",
+        "Google Images",
+        "e-paper archives"
+      ],
+      "verification": "Open the PDF or e-paper. Confirm the date, the page number, and the headline match the topic and date_range. Record the exact page for each cutting."
+    },
+    {
+      "capture_method": "Search Google Images (Bengali query first, then English, then the date). Download the highest-resolution version available. Save a screenshot of the source page as proof of where it was found.",
+      "filename_pattern_bn": "{{topic_bn}} {{subject_bn}} {{date_or_location_bn}}",
+      "id": "02",
+      "inventory_category": "photos",
+      "key": "photos",
+      "name_bn": "ছবি",
+      "name_en": "Photos — archival, press, amateur, satellite, present-day location",
+      "notes": "Include present-day location photos: they show what the place looks like now and anchor the story.",
+      "priority": "high",
+      "rights_required": "Press and amateur photos are usually copyrighted. Mark needs_permission unless public domain or permission granted. Record the photographer / agency where known.",
+      "search_queries_bn": [
+        "{{topic_bn}} ছবি",
+        "{{topic_bn}} ফটো",
+        "{{topic_bn}} {{location_bn}} ছবি"
+      ],
+      "search_queries_en": [
+        "{{topic}} photo",
+        "{{topic}} photograph",
+        "{{topic}} {{location}} photo"
+      ],
+      "sources": [
+        "Google Images",
+        "Newspaper photo archives",
+        "Facebook",
+        "Flickr",
+        "Wikimedia Commons",
+        "Satellite imagery (Google Earth)",
+        "Present-day location visit"
+      ],
+      "verification": "Reverse-image search where possible. Confirm the photo is of this event and this date, not a different event. Record the location shown and the date taken where known."
+    },
+    {
+      "capture_method": "Search YouTube, Facebook, and TV news archives. Note the exact minute:second of the relevant segment. Download where the licence allows; otherwise save the link, the channel, and a screenshot of the title and date.",
+      "filename_pattern_bn": "{{topic_bn}} {{channel_or_source_bn}} ভিডিও {{date_bn}}",
+      "id": "03",
+      "inventory_category": "video",
+      "key": "video",
+      "name_bn": "ভিডিও",
+      "name_en": "Video — archival, TV news, amateur mobile, CCTV, drone, YouTube/Facebook",
+      "notes": "Missing videos are acceptable. Do not invent footage. Do not use footage from a different event.",
+      "priority": "high",
+      "rights_required": "TV and YouTube footage is usually copyrighted. Mark needs_permission unless licensed or public domain. Record the channel and uploader.",
+      "search_queries_bn": [
+        "{{topic_bn}} ভিডিও",
+        "{{topic_bn}} টিভি নিউজ",
+        "{{topic_bn}} ফুটেজ"
+      ],
+      "search_queries_en": [
+        "{{topic}} video",
+        "{{topic}} news footage",
+        "{{topic}} CCTV"
+      ],
+      "sources": [
+        "YouTube",
+        "Facebook Video",
+        "TV news archives (ATN, Somoy TV, Channel 24, BBC, Al Jazeera)",
+        "archive.org",
+        "Amateur mobile video shared on social media"
+      ],
+      "verification": "Watch the segment. Confirm the date, place, and event match. Record the exact minute:second and what is visible."
+    },
+    {
+      "capture_method": "Search radio archives, YouTube audio, and interview recordings. Note the exact minute:second. Transcribe the relevant part in the notes or in a linked transcript file.",
+      "filename_pattern_bn": "{{topic_bn}} {{speaker_bn}} সাক্ষাৎকার অডিও {{date_bn}}",
+      "id": "04",
+      "inventory_category": "audio",
+      "key": "audio",
+      "name_bn": "অডিও",
+      "name_en": "Audio — radio, interview recording, phone call, ambient",
+      "notes": "Ambient sound from the location is useful in the edit even when no words are spoken.",
+      "priority": "medium",
+      "rights_required": "Recordings are usually copyrighted or private. Mark needs_permission unless the speaker gave permission or the recording is public domain.",
+      "search_queries_bn": [
+        "{{topic_bn}} অডিও",
+        "{{topic_bn}} রেডিও",
+        "{{topic_bn}} সাক্ষাৎকার"
+      ],
+      "search_queries_en": [
+        "{{topic}} radio",
+        "{{topic}} interview audio",
+        "{{topic}} recording"
+      ],
+      "sources": [
+        "Radio archives (Bangladesh Betar, BBC Bangla)",
+        "YouTube audio",
+        "Interview recordings",
+        "Phone recordings shared by families (with permission)"
+      ],
+      "verification": "Listen to the segment. Confirm the speaker, the date, and what is said. Transcribe key lines word for word."
+    },
+    {
+      "capture_method": "Search government sites, court sites, and archive.org. Download the PDF. Read it and record the exact page for each relevant fact, table, or finding.",
+      "filename_pattern_bn": "{{topic_bn}} {{document_type_bn}} {{issuing_body_bn}} {{date_bn}}",
+      "id": "05",
+      "inventory_category": "documents",
+      "key": "documents",
+      "name_bn": "দলিল / নথি",
+      "name_en": "Documents — govt report, inquiry commission, court, FIR, RTI, company record",
+      "notes": "Official documents are the strongest evidence. Quote them with page numbers.",
+      "priority": "high",
+      "rights_required": "Government reports are often public domain or public records. Court records are public. Mark the exact status; do not assume.",
+      "search_queries_bn": [
+        "{{topic_bn}} তদন্ত প্রতিবেদন",
+        "{{topic_bn}} প্রতিবেদন",
+        "{{topic_bn}} মামলা"
+      ],
+      "search_queries_en": [
+        "{{topic}} inquiry report",
+        "{{topic}} investigation report",
+        "{{topic}} court case"
+      ],
+      "sources": [
+        "Government ministries",
+        "Inquiry commission reports",
+        "Court records",
+        "RTI replies",
+        "Company / operator records",
+        "archive.org"
+      ],
+      "verification": "Confirm the issuing body, the date, and the page. Quote the finding with its page number."
+    },
+    {
+      "capture_method": "Search Facebook, X, and TikTok with the Bengali query. Screenshot the post with the date, author, and comments visible. Save the screenshot and the post link. Do not rely on the link alone — posts are deleted.",
+      "filename_pattern_bn": "{{topic_bn}} {{platform_bn}} পোস্ট {{author_bn}} {{date_bn}}",
+      "id": "06",
+      "inventory_category": "digital_social",
+      "key": "digital_social",
+      "name_bn": "সোশ্যাল মিডিয়া",
+      "name_en": "Digital / social — Facebook, X, TikTok, blog, forum, comments (with screenshot)",
+      "notes": "A screenshot is the asset. A link alone is not enough, because posts are deleted and accounts are closed.",
+      "priority": "medium",
+      "rights_required": "Social posts are copyrighted by their authors. Mark needs_permission for republication. Screenshots for research are a fair-use note, not a licence to publish.",
+      "search_queries_bn": [
+        "{{topic_bn}} ফেসবুক",
+        "{{topic_bn}} পোস্ট",
+        "{{topic_bn}} ভাইরাল"
+      ],
+      "search_queries_en": [
+        "{{topic}} Facebook",
+        "{{topic}} social media",
+        "{{topic}} post"
+      ],
+      "sources": [
+        "Facebook",
+        "X (Twitter)",
+        "TikTok",
+        "Blogs",
+        "Forums",
+        "YouTube comments"
+      ],
+      "verification": "Screenshot with date and author visible. Confirm the post is about this event and this date. Note if the post was later deleted or corrected."
+    },
+    {
+      "capture_method": "Search government statistics, news data pages, and academic sources. Download the table or dataset. Record the source, the date of the data, and the exact table or figure number. Redraw the chart yourself — do not copy a copyrighted chart image without permission.",
+      "filename_pattern_bn": "{{topic_bn}} {{data_type_bn}} {{source_bn}} {{date_bn}}",
+      "id": "07",
+      "inventory_category": "data_maps_charts",
+      "key": "data_maps_charts",
+      "name_bn": "তথ্য / মানচিত্র / চার্ট",
+      "name_en": "Data / maps / charts — statistics, maps, timelines, graphs, with source",
+      "notes": "Every number in the film must trace to a table or dataset recorded here.",
+      "priority": "medium",
+      "rights_required": "Data itself is usually not copyrighted, but a published chart image is. Redraw charts and credit the data source.",
+      "search_queries_bn": [
+        "{{topic_bn}} পরিসংখ্যান",
+        "{{topic_bn}} মানচিত্র",
+        "{{topic_bn}} তথ্য"
+      ],
+      "search_queries_en": [
+        "{{topic}} statistics",
+        "{{topic}} map",
+        "{{topic}} data"
+      ],
+      "sources": [
+        "Bangladesh Bureau of Statistics",
+        "Government data portals",
+        "News data desks",
+        "Google Earth / OpenStreetMap",
+        "Academic datasets"
+      ],
+      "verification": "Check the data date and the definition (what was counted, and how). Record the table or figure number."
+    },
+    {
+      "capture_method": "Interview in person, by phone, or by video call. Record with permission. Transcribe word for word. Note the date, place, and the speaker's relationship to the event.",
+      "filename_pattern_bn": "{{topic_bn}} {{speaker_bn}} সাক্ষাৎকার {{date_bn}}",
+      "id": "08",
+      "inventory_category": "testimony",
+      "key": "testimony",
+      "name_bn": "সাক্ষ্য",
+      "name_en": "Testimony — eyewitness, expert, family interview (transcript)",
+      "notes": "Testimony is evidence, but it is a person's memory. Note where it agrees with documents and where it differs.",
+      "priority": "high",
+      "rights_required": "Always get recorded permission to use an interview. Mark permission_granted only when you have it. Family testimony about a death needs extra care and consent.",
+      "search_queries_bn": [
+        "{{topic_bn}} প্রত্যক্ষদর্শী",
+        "{{topic_bn}} সাক্ষাৎকার",
+        "{{topic_bn}} পরিবার"
+      ],
+      "search_queries_en": [
+        "{{topic}} eyewitness",
+        "{{topic}} survivor interview",
+        "{{topic}} family interview"
+      ],
+      "sources": [
+        "Eyewitnesses",
+        "Survivors",
+        "Families of victims",
+        "Experts (engineers, lawyers, journalists)",
+        "Previously published interviews in newspapers and TV"
+      ],
+      "verification": "Cross-check dates, places, and numbers against documents (type 05). Note disagreements instead of hiding them."
+    },
+    {
+      "capture_method": "Search Google Books, Google Scholar, university libraries, and archive.org. Note the exact page for each quoted passage. Download where the licence allows.",
+      "filename_pattern_bn": "{{topic_bn}} {{book_or_paper_bn}} {{author_bn}} {{page_bn}}",
+      "id": "09",
+      "inventory_category": "books_research",
+      "key": "books_research",
+      "name_bn": "বই / গবেষণা",
+      "name_en": "Books / research — books, journals, thesis, academic papers",
+      "notes": "Books and papers give context: why this event happened, not just what happened.",
+      "priority": "medium",
+      "rights_required": "Books and papers are copyrighted. Short quotations with page numbers are fair use for research; republication needs permission. Mark accordingly.",
+      "search_queries_bn": [
+        "{{topic_bn}} বই",
+        "{{topic_bn}} গবেষণা",
+        "{{topic_bn}} থিসিস"
+      ],
+      "search_queries_en": [
+        "{{topic}} book",
+        "{{topic}} research paper",
+        "{{topic}} thesis"
+      ],
+      "sources": [
+        "Google Books",
+        "Google Scholar",
+        "University libraries",
+        "archive.org",
+        "JSTOR"
+      ],
+      "verification": "Record the author, title, publisher, year, and exact page of each quotation."
+    },
+    {
+      "capture_method": "Generate with an image or video model, or build a map animation or 3D reconstruction from verified data. Save the generation prompt with the asset. Label it ILLUSTRATION in the filename, in the notes, and on screen.",
+      "filename_pattern_bn": "{{topic_bn}} এআই চিত্রায়ণ {{subject_bn}}",
+      "id": "10",
+      "inventory_category": "ai_reconstruction",
+      "key": "ai_reconstruction",
+      "name_bn": "এআই পুনর্নির্মাণ",
+      "name_en": "AI reconstruction — AI image/video, map animation, 3D (ILLUSTRATION, NOT evidence)",
+      "notes": "MUST be labelled ILLUSTRATION, NOT evidence — in the filename, in the inventory notes, and on screen in the film. Never present AI material as if it were real footage or a real photo.",
+      "priority": "medium",
+      "rights_required": "AI-generated material is usually usable, but check the generator's terms. The label ILLUSTRATION is a content rule, not a rights rule — it applies even when the rights are clear.",
+      "search_queries_bn": [],
+      "search_queries_en": [],
+      "sources": [
+        "Image generation models (ChatGPT, Gemini, Midjourney)",
+        "Video generation models",
+        "Map animation from verified data",
+        "3D reconstruction from verified plans and photos"
+      ],
+      "verification": "Check the reconstruction against the verified facts: place, date, objects, and scale. If a detail is not verified, remove it or label it as an assumption."
+    },
+    {
+      "capture_method": "Use licensed music, or commission an original score. Record the licence, the composer, and the track. Ambient sound can be recorded at the location.",
+      "filename_pattern_bn": "{{topic_bn}} আবহ সঙ্গীত {{track_bn}}",
+      "id": "11",
+      "inventory_category": "music_sound",
+      "key": "music_sound",
+      "name_bn": "সঙ্গীত / শব্দ",
+      "name_en": "Music / sound — score, ambient, theme",
+      "notes": "Music sets the tone. For this workflow the tone is grave and investigative, never triumphant or comic.",
+      "priority": "medium",
+      "rights_required": "Music is almost always copyrighted. Use licensed, public-domain, or commissioned music only. Mark the licence for every track.",
+      "search_queries_bn": [
+        "{{topic_bn}} আবহ সঙ্গীত"
+      ],
+      "search_queries_en": [
+        "documentary score grave investigative",
+        "royalty-free documentary music"
+      ],
+      "sources": [
+        "Licensed music libraries",
+        "Commissioned composers",
+        "Public-domain recordings",
+        "Location ambient recordings"
+      ],
+      "verification": "Confirm the licence covers film use, not just personal use. Keep the licence document with the asset."
+    },
+    {
+      "capture_method": "For every asset, check the licence, ask for permission where needed, and log the result here. This is not a separate search — it is a check run on every other asset type.",
+      "filename_pattern_bn": "{{topic_bn}} অধিকার {{asset_name_bn}}",
+      "id": "12",
+      "inventory_category": "rights_licence",
+      "key": "rights_licence",
+      "name_bn": "অধিকার / লাইসেন্স",
+      "name_en": "Rights / licence — licence, permission, credit, fair-use log for EVERY asset",
+      "notes": "Required for every asset. An asset with unknown rights is marked needs_permission and must not be published until the rights are cleared.",
+      "priority": "required",
+      "rights_required": "This type IS the rights check. Every entry here records the rights decision for another asset.",
+      "search_queries_bn": [],
+      "search_queries_en": [],
+      "sources": [
+        "Licence documents",
+        "Permission emails and letters",
+        "Publisher / agency rights pages",
+        "Fair-use notes with reasons"
+      ],
+      "verification": "For each asset, answer: who owns it, what licence or permission covers it, who must be credited, and whether it can be published. If any answer is unknown, mark needs_permission."
+    }
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,328 @@
+{
+  "asset_types": [
+    {
+      "id": "01",
+      "key": "newspaper_cuttings",
+      "name_en": "Newspaper / print cuttings, e-paper PDFs",
+      "priority": "highest"
+    },
+    {
+      "id": "02",
+      "key": "photos",
+      "name_en": "Photos — archival, press, amateur, satellite, present-day location",
+      "priority": "high"
+    },
+    {
+      "id": "03",
+      "key": "video",
+      "name_en": "Video — archival, TV news, amateur mobile, CCTV, drone, YouTube/Facebook",
+      "priority": "high"
+    },
+    {
+      "id": "04",
+      "key": "audio",
+      "name_en": "Audio — radio, interview recording, phone call, ambient",
+      "priority": "medium"
+    },
+    {
+      "id": "05",
+      "key": "documents",
+      "name_en": "Documents — govt report, inquiry commission, court, FIR, RTI, company record",
+      "priority": "high"
+    },
+    {
+      "id": "06",
+      "key": "digital_social",
+      "name_en": "Digital / social — Facebook, X, TikTok, blog, forum, comments (with screenshot)",
+      "priority": "medium"
+    },
+    {
+      "id": "07",
+      "key": "data_maps_charts",
+      "name_en": "Data / maps / charts — statistics, maps, timelines, graphs, with source",
+      "priority": "medium"
+    },
+    {
+      "id": "08",
+      "key": "testimony",
+      "name_en": "Testimony — eyewitness, expert, family interview (transcript)",
+      "priority": "high"
+    },
+    {
+      "id": "09",
+      "key": "books_research",
+      "name_en": "Books / research — books, journals, thesis, academic papers",
+      "priority": "medium"
+    },
+    {
+      "id": "10",
+      "key": "ai_reconstruction",
+      "name_en": "AI reconstruction — AI image/video, map animation, 3D (ILLUSTRATION, NOT evidence)",
+      "priority": "medium"
+    },
+    {
+      "id": "11",
+      "key": "music_sound",
+      "name_en": "Music / sound — score, ambient, theme",
+      "priority": "medium"
+    },
+    {
+      "id": "12",
+      "key": "rights_licence",
+      "name_en": "Rights / licence — licence, permission, credit, fair-use log for EVERY asset",
+      "priority": "required"
+    }
+  ],
+  "drive_folders": [
+    "Newspaper Cuttings",
+    "Images",
+    "Videos",
+    "Research and Documents"
+  ],
+  "inventory_format": {
+    "category_enum": [
+      "newspaper_cuttings",
+      "photos",
+      "video",
+      "audio",
+      "documents",
+      "digital_social",
+      "data_maps_charts",
+      "testimony",
+      "books_research",
+      "ai_reconstruction",
+      "music_sound",
+      "rights_licence"
+    ],
+    "columns": [
+      "Name",
+      "Link",
+      "Page",
+      "Category",
+      "Status"
+    ],
+    "name_rules": "Bengali, descriptive, details in the name, no .JPG/.PDF extension in the Name column.",
+    "page_rules": "Exact page (print/PDF), minute:second (video/audio), or location (photo/map). Never blank, never 'see PDF'. Page column is to the right of Link.",
+    "rights_enum": [
+      "public_domain",
+      "licensed",
+      "fair_use",
+      "permission_granted",
+      "needs_permission",
+      "unknown"
+    ],
+    "spreadsheet": {
+      "body_font_size": 13,
+      "colour_coded_by_category": true,
+      "header_font_size": 14
+    },
+    "status_enum": [
+      "found",
+      "downloaded",
+      "verified",
+      "needs_permission",
+      "missing",
+      "not_found"
+    ]
+  },
+  "meta": {
+    "author": "Farhan Habib Faraz",
+    "date": "2026-12-01",
+    "description": "Model-agnostic Master Kit to make a documentary film from research to final cut in any LLM. Plain Markdown + JSON only. No model-specific syntax.",
+    "licence": "MIT",
+    "name": "ai-documentary-workflow",
+    "project": "Filebondi",
+    "prompt_order": [
+      "Role",
+      "Task",
+      "Context",
+      "Constraints",
+      "Output Contract",
+      "Examples",
+      "Self-check"
+    ],
+    "reproducibility": {
+      "guarantees": [
+        "same_steps",
+        "same_structure",
+        "same_output_schema",
+        "same_quality_bar",
+        "same_checks"
+      ],
+      "note": "100% word-for-word identical output is impossible, even at temperature 0. This workflow enforces instead: same steps, same structure, same output schema, same quality bar, same checks."
+    },
+    "variables": [
+      {
+        "description": "The event, person, or place the film is about.",
+        "example": "The sinking of a passenger ferry, 2014",
+        "name": "topic"
+      },
+      {
+        "description": "The dates that matter for the film.",
+        "example": "2014-08-04 to 2014-08-07",
+        "name": "date_range"
+      },
+      {
+        "description": "The voiceover and inventory language.",
+        "example": "Bengali (Bangla)",
+        "name": "language"
+      }
+    ],
+    "version": "1.0.0"
+  },
+  "phases": [
+    {
+      "goal": "Confirm the three variables and nothing else.",
+      "id": 0,
+      "name": "Intake",
+      "steps": [
+        "Collect topic, date_range, and language.",
+        "Confirm them back to the user in one line.",
+        "If any variable is missing, ask for it. Do not guess a date range."
+      ]
+    },
+    {
+      "goal": "Build a timeline from named, checkable sources.",
+      "id": 1,
+      "name": "Research and fact-check",
+      "output": "film_brief",
+      "steps": [
+        "Build a timeline of the event from named sources only.",
+        "List key facts: what happened, when, where, who was involved, what the numbers are, what is disputed.",
+        "Note where sources disagree and keep the disagreement in the record.",
+        "Give every factual claim a claim ID and a source. A claim without a source is a note, not a fact."
+      ]
+    },
+    {
+      "goal": "Collect assets across all 12 asset types, newspaper cuttings first and most intensely.",
+      "id": 2,
+      "name": "Asset search",
+      "output": "inventory",
+      "steps": [
+        "Search all 12 asset types in prompts/01 to prompts/12.",
+        "Read each PDF and paper yourself and record the exact page for each photo, cutting, and asset.",
+        "Search Google Images extensively for printed newspaper photos.",
+        "Missing videos are acceptable. Missing newspaper photos are not.",
+        "For every asset record: Bengali filename, source link, exact page/minute/location, category, status, rights status."
+      ]
+    },
+    {
+      "columns": [
+        "Name",
+        "Link",
+        "Page",
+        "Category",
+        "Status"
+      ],
+      "goal": "Log every asset in the fixed column order.",
+      "id": 3,
+      "name": "Master inventory",
+      "output": "inventory",
+      "rules": [
+        "Name is in Bengali, descriptive, details in the name, no .JPG/.PDF extension in the Name column.",
+        "Page is immediately to the right of Link.",
+        "Page is the exact page, minute:second, or location. Never blank, never 'see PDF'.",
+        "Category is one of the 12 asset types.",
+        "Status is one of: found, downloaded, verified, needs_permission, missing, not_found.",
+        "In the spreadsheet version: colour-coded by category, header font size 14, body font size 13."
+      ]
+    },
+    {
+      "goal": "Shape the story from the evidence.",
+      "id": 4,
+      "name": "Story and script",
+      "steps": [
+        "Structure: Vox-style, evidence-driven. Hook with a verified fact, then the timeline, then what is known, what is disputed, and what is still unknown.",
+        "Every scene must cite at least one inventory entry by its Bengali name.",
+        "No invented dialogue, scenes, or numbers."
+      ]
+    },
+    {
+      "goal": "Write narration and a Google TTS prompt in the fixed voiceover style.",
+      "id": 5,
+      "name": "Bengali voiceover script and TTS prompt",
+      "voiceover_spec": {
+        "accent": "Dhaka Bangladeshi Bangla",
+        "delivery": "No newsreader delivery. No audiobook delivery.",
+        "pace_wpm": "180-190",
+        "style": "Vox-style, evidence-driven",
+        "tone": "Grave / investigative",
+        "voice": "Mature deep male voice"
+      }
+    },
+    {
+      "goal": "Check the film against the research record before it counts as done.",
+      "id": 6,
+      "name": "Edit and assembly checklist",
+      "steps": [
+        "Every line of narration has a visual: a named asset from the inventory, or a labelled AI reconstruction.",
+        "Real footage, archival material, and AI illustration are kept separate. AI material is always labelled ILLUSTRATION, never presented as evidence.",
+        "Check every name, date, number, quotation, map, label, and caption against the Phase 1 research record.",
+        "Credits: every asset credited by source. Rights log complete before export."
+      ]
+    },
+    {
+      "drive_folders": [
+        "Newspaper Cuttings",
+        "Images",
+        "Videos",
+        "Research and Documents"
+      ],
+      "goal": "File the assets so anyone can find them.",
+      "id": 7,
+      "name": "Organise and publish",
+      "rules": [
+        "Filenames are in Bengali, clearly renamed.",
+        "Keep the master inventory with the folders.",
+        "If a filename changes, update the inventory in the same step."
+      ]
+    }
+  ],
+  "self_check": [
+    "Output is JSON matching schema.json. No free text as the main output.",
+    "Every entry has a Bengali name with no .JPG/.PDF extension.",
+    "Every entry has a link (URL, or an exact source reference if no URL exists).",
+    "Every entry has a page — exact page, minute:second, or location. Never blank, never 'see PDF'.",
+    "Every entry has a category from the 12-type enum.",
+    "Every entry has a status from the status enum.",
+    "Every entry has a rights status. Unknown rights are marked needs_permission, never left blank.",
+    "Newspaper cuttings are present. If none were found, the output says so explicitly and lists what was tried.",
+    "AI reconstruction entries are labelled ILLUSTRATION, NOT evidence in their notes.",
+    "The three variables (topic, date_range, language) are the only things that changed from the template.",
+    "No invented facts, dates, numbers, or quotations. Every claim traces to a source in the inventory."
+  ],
+  "tool_matrix": {
+    "chatgpt": {
+      "best_at": "Browser-based browsing and live pages; image and video generation; code and data work."
+    },
+    "claude": {
+      "best_at": "Long-document reading and careful reasoning; structured writing; 100k+ word documents."
+    },
+    "fallback_chain": [
+      "Try another LLM (ChatGPT, then Claude, then Gemini) with the same prompt.",
+      "Try the Wayback Machine (web.archive.org) for the same URL and date.",
+      "Try archive.org for the same newspaper, book, or document.",
+      "Try print-to-PDF from the browser, or a browser screenshot, instead of a direct download.",
+      "Try Google Images with the Bengali query, then the English query, then the date.",
+      "Try Facebook / YouTube search with the Bengali query for amateur photos and video.",
+      "Try a different source for the same fact and record the substitution in the inventory.",
+      "If all fail, log it as missing / not_found with the attempts recorded, and move on."
+    ],
+    "muse": {
+      "best_at": "Organised, high-volume web research and inventory building; reading PDFs and recording exact pages; extensive Google Images search.",
+      "cannot_do": [
+        "Screenshot a view-only Google Drive viewer",
+        "Download a view-only file (403)",
+        "Access a paywalled e-paper without a subscription"
+      ]
+    }
+  },
+  "voiceover_spec": {
+    "accent": "Dhaka Bangladeshi Bangla",
+    "delivery": "No newsreader delivery. No audiobook delivery.",
+    "pace_wpm": "180-190",
+    "style": "Vox-style, evidence-driven",
+    "tone": "Grave / investigative",
+    "voice": "Mature deep male voice"
+  }
+}

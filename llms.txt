@@ -1,0 +1,43 @@
+# AI Documentary Workflow
+
+> A model-agnostic Master Kit / SKILL file to make a documentary film — from research to final cut — in any LLM (ChatGPT, Claude, Gemini, Muse, Llama).
+> By Farhan Habib Faraz, creator of Filebondi (documentary film project).
+
+## How to use
+
+- Read SKILL.md first. It is the whole workflow.
+- Copy PROMPT.md into any LLM, fill in only topic, date_range, language, and send it.
+- Return JSON that validates against schema.json. No free text as the main output.
+- Every asset entry must have: name (Bengali, no file extension), link, page (exact page or minute:second), category (one of the 12 types), status, rights status.
+- Newspaper cuttings are the most vital asset. Printed newspaper photos are indispensable. Missing videos are acceptable.
+- Never stop at one failure. Use the tool matrix and fallback chain in SKILL.md (Wayback Machine, archive.org, print-to-PDF, browser screenshot, Google Images, Facebook/YouTube).
+
+## Files
+
+- README.md: landing page, quick start, file map, reproducibility note.
+- SKILL.md: master skill file, phases 0-7, fixed prompt order, 12 asset types, tool matrix, fallbacks, self-check, version 1.0.0.
+- PROMPT.md: one copy-paste universal prompt for any LLM.
+- workflow.json: the whole workflow as structured data.
+- schema.json: JSON Schema for a film brief and an inventory entry.
+- assets/asset-taxonomy.json: all 12 asset types with queries, sources, capture methods, filename patterns.
+- prompts/01-newspaper-cuttings.md to prompts/12-rights-licence.md: one full prompt per asset type.
+- examples/pinak-6-example-output.json: one optional worked example inventory (swap in any topic).
+- examples/pinak-6-brief.md: one optional worked example brief.
+- LICENSE: MIT, copyright Farhan Habib Faraz.
+- CHANGELOG.md: version history.
+
+## Key rules
+
+- Only 3 variables change per film: {{topic}}, {{date_range}}, {{language}}. Everything else is frozen.
+- Fixed prompt order: Role, Task, Context, Constraints, Output Contract, Examples, Self-check.
+- Honest reproducibility: 100% word-for-word identical output is impossible even at temperature 0. Enforce instead: same steps, same structure, same schema, same quality bar, same checks.
+- Inventory columns in order: Name, Link, Page, Category, Status. Page is to the right of Link.
+- Bengali filenames, clearly renamed, no .JPG/.PDF extension in the Name column.
+- Voiceover: Vox-style, evidence-driven, mature deep male voice, Dhaka Bangladeshi Bangla accent, grave/investigative, 180-190 WPM, no newsreader/audiobook delivery.
+- AI reconstruction must be labelled ILLUSTRATION, NOT evidence.
+- Every asset needs a rights/licence status. Do not use an asset with unknown rights without marking it needs_permission.
+- Google Drive folders per film: Newspaper Cuttings, Images, Videos, Research and Documents.
+
+## Optional
+
+- This repo is public and free to use under the MIT licence, with attribution to Farhan Habib Faraz / Filebondi.

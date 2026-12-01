@@ -1,0 +1,134 @@
+{
+  "film_brief": {
+    "date_range": "2014-08-04 to 2014-08-07",
+    "key_facts": [
+      {
+        "claim": "At least 132 people were missing after the Pinak-6 launch capsized.",
+        "source": "Prothom Alo, 6 August 2014",
+        "status": "verified"
+      },
+      {
+        "claim": "The launch capsized near Mawa, Munshiganj, on the Padma river on 4 August 2014.",
+        "source": "Prothom Alo, 6 August 2014",
+        "status": "verified"
+      },
+      {
+        "claim": "Around 80 families were waiting at Mawa ghat for news of their missing relatives.",
+        "source": "Prothom Alo, 6 August 2014, front page headline: শোকে কাতর ৮০ পরিবার",
+        "status": "verified"
+      }
+    ],
+    "language": "Bengali (Bangla)",
+    "summary": "On 4 August 2014 the launch Pinak-6 capsized near Mawa, Munshiganj, on the Padma river, leaving at least 132 people missing. On 6 August 2014 Prothom Alo reported on its front page, under the headline শোকে কাতর ৮০ পরিবার, that around 80 families were waiting at Mawa ghat for news of their relatives. Rescue and recovery continued in the days that followed.",
+    "timeline": [
+      {
+        "date": "2014-08-04",
+        "event": "Launch Pinak-6 capsizes near Mawa, Munshiganj, on the Padma river.",
+        "source": "Prothom Alo, 6 August 2014"
+      },
+      {
+        "date": "2014-08-05",
+        "event": "Search and rescue continues; families gather at Mawa ghat.",
+        "source": "Prothom Alo, 6 August 2014"
+      },
+      {
+        "date": "2014-08-06",
+        "event": "Prothom Alo front page reports around 80 families in grief at Mawa ghat; at least 132 people missing.",
+        "source": "Prothom Alo, 6 August 2014, pages 1-4"
+      }
+    ],
+    "topic": "Pinak-6 launch sinking, 2014"
+  },
+  "inventory": [
+    {
+      "category": "newspaper_cuttings",
+      "link": "https://www.prothomalo.com/",
+      "name": "পিনাক-৬ লঞ্চডুবি প্রথম আলো প্রথম পাতা ৬ আগস্ট ২০১৪ শোকে কাতর ৮০ পরিবার",
+      "notes": "Front page headline: শোকে কাতর ৮০ পরিবার. Related coverage continues on pages 2-4.",
+      "page": "প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ১",
+      "rights": "needs_permission",
+      "status": "found"
+    },
+    {
+      "category": "newspaper_cuttings",
+      "link": "https://www.prothomalo.com/",
+      "name": "পিনাক-৬ লঞ্চডুবি প্রথম আলো ভেতরের পাতা ৬ আগস্ট ২০১৪ উদ্ধার অভিযান",
+      "notes": "Inside-pages coverage of the rescue operation. Read the PDF and record the exact photo captions on this page.",
+      "page": "প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ২",
+      "rights": "needs_permission",
+      "status": "found"
+    },
+    {
+      "category": "newspaper_cuttings",
+      "link": "https://www.prothomalo.com/",
+      "name": "পিনাক-৬ লঞ্চডুবি প্রথম আলো ৬ আগস্ট ২০১৪ নিখোঁজদের তালিকা",
+      "notes": "List of missing passengers as printed on 6 August 2014. Cross-check names against the inquiry report before using them in narration.",
+      "page": "প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ৩",
+      "rights": "needs_permission",
+      "status": "found"
+    },
+    {
+      "category": "newspaper_cuttings",
+      "link": "https://www.prothomalo.com/",
+      "name": "পিনাক-৬ লঞ্চডুবি প্রথম আলো ৬ আগস্ট ২০১৪ মাওয়া ঘাটের ছবি",
+      "notes": "Printed newspaper photo of families waiting at Mawa ghat. Found by extensive Google Images search for পিনাক-৬ ছবি.",
+      "page": "প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ৪",
+      "rights": "needs_permission",
+      "status": "found"
+    },
+    {
+      "category": "photos",
+      "link": "https://www.google.com/imghp",
+      "name": "পিনাক-৬ লঞ্চডুবি মাওয়া ঘাটে নিখোঁজদের স্বজনদের ভিড়",
+      "notes": "Press photo of relatives waiting at Mawa ghat. Found via Google Images search for পিনাক-৬ লঞ্চডুবি ছবি. Verify the date before use.",
+      "page": "মাওয়া ঘাট, মুন্সীগঞ্জ, ৫ আগস্ট ২০১৪",
+      "rights": "needs_permission",
+      "status": "found"
+    },
+    {
+      "category": "video",
+      "link": "https://www.youtube.com/",
+      "name": "পিনাক-৬ লঞ্চডুবি টিভি সংবাদ ভিডিও ৫ আগস্ট ২০১৪",
+      "notes": "TV news report on the rescue operation. Use only the segment that shows Mawa ghat on 5 August 2014.",
+      "page": "০০:৪৫-০২:১০",
+      "rights": "needs_permission",
+      "status": "found"
+    },
+    {
+      "category": "documents",
+      "link": "https://archive.org/",
+      "name": "পিনাক-৬ লঞ্চডুবি তদন্ত প্রতিবেদন",
+      "notes": "Inquiry report on the sinking. Quote findings with page numbers. If the full report cannot be found, log it as missing with the attempts recorded.",
+      "page": "তদন্ত প্রতিবেদন, পাতা ১",
+      "rights": "public_domain",
+      "status": "found"
+    },
+    {
+      "category": "testimony",
+      "link": "https://www.prothomalo.com/",
+      "name": "পিনাক-৬ লঞ্চডুবি নিখোঁজ যাত্রীর পরিবারের সাক্ষাৎকার ৬ আগস্ট ২০১৪",
+      "notes": "Family interview published in Prothom Alo, 6 August 2014. Use only with the family's consent for republication; the newspaper quotation is cited here for research.",
+      "page": "প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ২",
+      "rights": "needs_permission",
+      "status": "found"
+    },
+    {
+      "category": "data_maps_charts",
+      "link": "https://www.openstreetmap.org/",
+      "name": "পিনাক-৬ লঞ্চডুবি মাওয়া ঘাট মানচিত্র পদ্মা নদী",
+      "notes": "Map of Mawa ghat and the Padma river showing where the launch capsized. Redrawn from OpenStreetMap data; credit OpenStreetMap contributors.",
+      "page": "মাওয়া ঘাট, মুন্সীগঞ্জ, পদ্মা নদী",
+      "rights": "public_domain",
+      "status": "verified"
+    },
+    {
+      "category": "ai_reconstruction",
+      "link": "https://github.com/farhanhabibfaraz/ai-documentary-workflow",
+      "name": "পিনাক-৬ লঞ্চডুবি এআই চিত্রায়ণ মাওয়া ঘাটের মানচিত্র অ্যানিমেশন",
+      "notes": "ILLUSTRATION, NOT evidence. Map animation of the route and the capsize point, built from verified locations only. Labelled ILLUSTRATION on screen.",
+      "page": "মানচিত্র অ্যানিমেশন, ০০:০০-০০:২০",
+      "rights": "licensed",
+      "status": "verified"
+    }
+  ]
+}

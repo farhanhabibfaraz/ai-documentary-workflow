@@ -1,0 +1,190 @@
+{
+  "$defs": {
+    "filmBrief": {
+      "additionalProperties": false,
+      "properties": {
+        "date_range": {
+          "description": "The dates that matter, e.g. 2014-08-04 to 2014-08-07.",
+          "minLength": 1,
+          "type": "string"
+        },
+        "key_facts": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "claim": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "source": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "verified",
+                  "disputed",
+                  "unverified"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "claim",
+              "source",
+              "status"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "language": {
+          "description": "Voiceover and inventory language, e.g. Bengali (Bangla).",
+          "minLength": 1,
+          "type": "string"
+        },
+        "summary": {
+          "description": "2-4 sentences. Every claim must be sourced.",
+          "minLength": 1,
+          "type": "string"
+        },
+        "timeline": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "description": "Date in YYYY-MM-DD form where known.",
+                "type": "string"
+              },
+              "event": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "source": {
+                "description": "Named source for this event.",
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "date",
+              "event",
+              "source"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "topic": {
+          "description": "The event, person, or place the film is about.",
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "date_range",
+        "language",
+        "summary",
+        "timeline",
+        "key_facts"
+      ],
+      "type": "object"
+    },
+    "inventoryEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "newspaper_cuttings",
+            "photos",
+            "video",
+            "audio",
+            "documents",
+            "digital_social",
+            "data_maps_charts",
+            "testimony",
+            "books_research",
+            "ai_reconstruction",
+            "music_sound",
+            "rights_licence"
+          ],
+          "type": "string"
+        },
+        "link": {
+          "description": "Source URL, or the exact source reference if there is no URL.",
+          "minLength": 1,
+          "type": "string"
+        },
+        "name": {
+          "description": "Bengali filename, descriptive, details in the name. No .JPG/.PDF extension in the name.",
+          "minLength": 1,
+          "type": "string"
+        },
+        "notes": {
+          "description": "Anything the user needs to know: fallback attempts, substitutions, AI-reconstruction labelling (ILLUSTRATION, NOT evidence), or where exactly in the source the asset is.",
+          "type": "string"
+        },
+        "page": {
+          "description": "Exact page (print/PDF), minute:second (video/audio), or location (photo/map). Never blank, never 'see PDF'.",
+          "minLength": 1,
+          "type": "string"
+        },
+        "rights": {
+          "description": "Rights / licence status. Unknown rights must be marked needs_permission, never left blank.",
+          "enum": [
+            "public_domain",
+            "licensed",
+            "fair_use",
+            "permission_granted",
+            "needs_permission",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "found",
+            "downloaded",
+            "verified",
+            "needs_permission",
+            "missing",
+            "not_found"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "link",
+        "page",
+        "category",
+        "status",
+        "rights"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/farhanhabibfaraz/ai-documentary-workflow/schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "JSON Schema for a film brief and a master inventory entry. Every substantive output of the AI Documentary Workflow must validate against this schema.",
+  "properties": {
+    "film_brief": {
+      "$ref": "#/$defs/filmBrief"
+    },
+    "inventory": {
+      "description": "Master inventory. Columns in order: Name | Link | Page | Category | Status.",
+      "items": {
+        "$ref": "#/$defs/inventoryEntry"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "film_brief",
+    "inventory"
+  ],
+  "title": "AI Documentary Workflow — output schema",
+  "type": "object"
+}
