@@ -126,7 +126,7 @@
     ]
   },
   "meta": {
-    "author": "Farhan Habib Faraz",
+    "author": "Farhan Habib Faraz — Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer",
     "date": "2026-12-01",
     "description": "Model-agnostic Master Kit to make a documentary film from research to final cut in any LLM. Plain Markdown + JSON only. No model-specific syntax.",
     "licence": "MIT",

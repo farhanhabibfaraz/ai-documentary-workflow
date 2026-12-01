@@ -4,7 +4,7 @@
 
 Paste one prompt into ChatGPT, Claude, Gemini, Muse, or Llama, give it a topic, and get the same workflow, the same output structure, and the same quality bar every time. No model-specific tricks. Plain Markdown + JSON only.
 
-> Created by **Farhan Habib Faraz** — prompt engineer and creator of **Filebondi**, a documentary film project.
+> Created by **Farhan Habib Faraz** — Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer, and creator of **Filebondi**, a documentary film project.
 > This kit is the system behind Filebondi: evidence first, newspaper cuttings first, every asset verified and logged.
 
 ---
@@ -150,5 +150,5 @@ MIT — see [`LICENSE`](LICENSE). Free to use, adapt, and share, with attributio
 
 ## Credits
 
-- **Farhan Habib Faraz** — creator, prompt engineer, Filebondi.
+- **Farhan Habib Faraz** — Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer, creator of Filebondi.
 - Filebondi — the documentary film project this workflow was built for.

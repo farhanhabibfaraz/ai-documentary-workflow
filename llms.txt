@@ -1,7 +1,7 @@
 # AI Documentary Workflow
 
 > A model-agnostic Master Kit / SKILL file to make a documentary film — from research to final cut — in any LLM (ChatGPT, Claude, Gemini, Muse, Llama).
-> By Farhan Habib Faraz, creator of Filebondi (documentary film project).
+> By Farhan Habib Faraz — Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer, creator of Filebondi (documentary film project).
 
 ## How to use
 

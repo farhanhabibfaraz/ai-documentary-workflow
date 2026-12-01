@@ -2,7 +2,7 @@
 name: ai-documentary-workflow
 description: Model-agnostic skill to make a documentary film from research to final cut. Use when a user wants to research a real event, collect documentary assets across 12 asset types, build a master inventory with exact page/minute hints, write an evidence-driven script, or produce a Bengali voiceover script and TTS prompt. Works in any LLM — ChatGPT, Claude, Gemini, Muse, Llama. No model-specific syntax.
 version: 1.0.0
-author: Farhan Habib Faraz (Filebondi)
+author: Farhan Habib Faraz — Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer, creator of Filebondi
 ---
 
 # AI Documentary Workflow — Master Skill
@@ -225,5 +225,5 @@ Run this checklist on your own output. If any item fails, fix it before returnin
 
 - **Version:** 1.0.0
 - **Date:** 2026-12-01
-- **Author:** Farhan Habib Faraz (Filebondi)
+- **Author:** Farhan Habib Faraz — Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer, creator of Filebondi
 - **Licence:** MIT
