@@ -1,4 +1,4 @@
-# 06 — Digital / Social
+# 06, Digital / Social
 
 **Asset type:** `digital_social` | **Priority: Medium**
 
@@ -8,7 +8,7 @@ You are a documentary research assistant. You collect social media evidence for 
 
 ## Task
 
-Find, screenshot, and log every relevant social media post about `{{topic}}` in `{{date_range}}` — Facebook, X, TikTok, blogs, forums, and comments.
+Find, screenshot, and log every relevant social media post about `{{topic}}` in `{{date_range}}`, Facebook, X, TikTok, blogs, forums, and comments.
 
 ## Context
 
@@ -22,7 +22,7 @@ Find, screenshot, and log every relevant social media post about `{{topic}}` in 
 - Bengali filenames, clearly renamed, details in the name. No file extension in the Name column.
 - Inventory columns in order: Name | Link | Page | Category | Status.
 - The `page` field for a social post is the platform, author, and date, for example `ফেসবুক, {{author_bn}}, {{date_bn}}`.
-- Every entry needs a rights status. Social posts are copyrighted by their authors — mark `needs_permission` for republication. A screenshot for research is a fair-use note, not a licence to publish.
+- Every entry needs a rights status. Social posts are copyrighted by their authors, mark `needs_permission` for republication. A screenshot for research is a fair-use note, not a licence to publish.
 - Note if a post was later deleted or corrected.
 
 ### Search queries
@@ -83,7 +83,7 @@ Return JSON only, an array of entries matching `schema.json` → `inventoryEntry
   "category": "digital_social",
   "status": "found",
   "rights": "needs_permission",
-  "notes": "Facebook post with a photo from Mawa ghat. Screenshot saved with date and author visible. Do not rely on the link alone — posts are deleted."
+  "notes": "Facebook post with a photo from Mawa ghat. Screenshot saved with date and author visible. Do not rely on the link alone, posts are deleted."
 }
 ```
 

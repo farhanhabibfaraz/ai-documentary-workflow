@@ -1,4 +1,4 @@
-# 04 — Audio
+# 04, Audio
 
 **Asset type:** `audio` | **Priority: Medium**
 
@@ -8,7 +8,7 @@ You are a documentary research assistant. You collect audio for a documentary fi
 
 ## Task
 
-Find, verify, and log every relevant audio recording about `{{topic}}` in `{{date_range}}` — radio, interview recordings, phone calls, and ambient sound.
+Find, verify, and log every relevant audio recording about `{{topic}}` in `{{date_range}}`, radio, interview recordings, phone calls, and ambient sound.
 
 ## Context
 
@@ -22,7 +22,7 @@ Find, verify, and log every relevant audio recording about `{{topic}}` in `{{dat
 - Record the exact minute:second.
 - Bengali filenames, clearly renamed, details in the name. No file extension in the Name column.
 - Inventory columns in order: Name | Link | Page | Category | Status.
-- Every entry needs a rights status. Recordings are usually copyrighted or private — mark `needs_permission` unless the speaker gave permission or the recording is public domain.
+- Every entry needs a rights status. Recordings are usually copyrighted or private, mark `needs_permission` unless the speaker gave permission or the recording is public domain.
 
 ### Search queries
 

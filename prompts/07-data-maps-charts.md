@@ -1,4 +1,4 @@
-# 07 — Data / Maps / Charts
+# 07, Data / Maps / Charts
 
 **Asset type:** `data_maps_charts` | **Priority: Medium**
 
@@ -18,7 +18,7 @@ Find, verify, and log every relevant statistic, map, timeline, and graph about `
 ## Constraints
 
 - Record the source, the date of the data, and the exact table or figure number.
-- Redraw charts yourself — do not copy a copyrighted chart image without permission.
+- Redraw charts yourself, do not copy a copyrighted chart image without permission.
 - Bengali filenames, clearly renamed, details in the name. No file extension in the Name column.
 - Inventory columns in order: Name | Link | Page | Category | Status.
 - The `page` field is the table / figure / location, for example `সারণি ৩, ২০১৪` or `মাওয়া ঘাট, মুন্সীগঞ্জ, পদ্মা নদী`.
@@ -48,7 +48,7 @@ Search government statistics and news data pages. Download the table or dataset.
 
 ### How to verify
 
-Check the data date and the definition — what was counted, and how. Record the table or figure number.
+Check the data date and the definition, what was counted, and how. Record the table or figure number.
 
 ### Exact page / location hint
 

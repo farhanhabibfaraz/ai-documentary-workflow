@@ -1,4 +1,4 @@
-# 11 — Music / Sound
+# 11, Music / Sound
 
 **Asset type:** `music_sound` | **Priority: Medium**
 
@@ -8,7 +8,7 @@ You are a documentary research assistant. You collect music and sound for a docu
 
 ## Task
 
-Find, verify, and log music and sound for `{{topic}}` in `{{date_range}}` — score, ambient sound, and theme music.
+Find, verify, and log music and sound for `{{topic}}` in `{{date_range}}`, score, ambient sound, and theme music.
 
 ## Context
 

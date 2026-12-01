@@ -1,4 +1,4 @@
-# Pinak-6 — Example Film Brief
+# Pinak-6, Example Film Brief
 
 **Topic:** Pinak-6 launch sinking, 2014
 **Date range:** 2014-08-04 to 2014-08-07
@@ -18,22 +18,22 @@ On 4 August 2014 the launch Pinak-6 capsized near Mawa, Munshiganj, on the Padma
 
 ## Key facts
 
-- **At least 132 people missing** — Prothom Alo, 6 August 2014. Status: verified.
-- **Capsized near Mawa, Munshiganj, on the Padma river, 4 August 2014** — Prothom Alo, 6 August 2014. Status: verified.
-- **Around 80 families waiting at Mawa ghat** — Prothom Alo, 6 August 2014, front page headline "শোকে কাতর ৮০ পরিবার". Status: verified.
+- **At least 132 people missing**, Prothom Alo, 6 August 2014. Status: verified.
+- **Capsized near Mawa, Munshiganj, on the Padma river, 4 August 2014**, Prothom Alo, 6 August 2014. Status: verified.
+- **Around 80 families waiting at Mawa ghat**, Prothom Alo, 6 August 2014, front page headline "শোকে কাতর ৮০ পরিবার". Status: verified.
 
 ## Key assets
 
 The full inventory is in [`pinak-6-example-output.json`](pinak-6-example-output.json). Highlights:
 
-- *Prothom Alo*, 6 August 2014, front page, page 1 — "শোকে কাতর ৮০ পরিবার".
-- *Prothom Alo*, 6 August 2014, pages 2–4 — rescue operation, list of missing passengers, photo of families at Mawa ghat.
+- *Prothom Alo*, 6 August 2014, front page, page 1, "শোকে কাতর ৮০ পরিবার".
+- *Prothom Alo*, 6 August 2014, pages 2–4, rescue operation, list of missing passengers, photo of families at Mawa ghat.
 - Press photo of relatives waiting at Mawa ghat (Google Images).
 - TV news video, 5 August 2014, 00:45–02:10.
 - Inquiry report (archive.org).
 - Family interview, Prothom Alo, 6 August 2014, page 2.
 - Map of Mawa ghat and the Padma river (OpenStreetMap).
-- Map animation — labelled ILLUSTRATION, NOT evidence.
+- Map animation, labelled ILLUSTRATION, NOT evidence.
 
 ## Voiceover
 

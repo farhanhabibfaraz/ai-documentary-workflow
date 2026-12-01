@@ -1,4 +1,4 @@
-# 12 — Rights / Licence
+# 12, Rights / Licence
 
 **Asset type:** `rights_licence` | **Priority: REQUIRED for every asset**
 
@@ -8,7 +8,7 @@ You are a documentary research assistant. You check the rights for every asset i
 
 ## Task
 
-Check and log the rights for every asset about `{{topic}}` in `{{date_range}}` — licence, permission, credit, and a fair-use log.
+Check and log the rights for every asset about `{{topic}}` in `{{date_range}}`, licence, permission, credit, and a fair-use log.
 
 ## Context
 
@@ -22,15 +22,15 @@ Check and log the rights for every asset about `{{topic}}` in `{{date_range}}` �
 - If any answer is unknown, mark `needs_permission`. Never leave rights blank. Never guess.
 - Bengali filenames, clearly renamed, details in the name. No file extension in the Name column.
 - Inventory columns in order: Name | Link | Page | Category | Status.
-- The `page` field is the asset the rights entry refers to, for example `প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ১ — অধিকার যাচাই`.
+- The `page` field is the asset the rights entry refers to, for example `প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ১, অধিকার যাচাই`.
 - Keep permission emails, letters, and licence documents with the asset they cover.
 
 ### Search queries
 
 This asset type is a check, not a search. No search queries apply.
 
-Bengali: — (check)
-English: — (check)
+Bengali:, (check)
+English:, (check)
 
 ### Where to search
 
@@ -46,7 +46,7 @@ For each asset, answer: who owns it, what licence or permission covers it, who m
 
 ### Exact page / location hint
 
-The asset the rights entry refers to, for example `প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ১ — অধিকার যাচাই`.
+The asset the rights entry refers to, for example `প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ১, অধিকার যাচাই`.
 
 ### Bengali filename convention
 
@@ -72,7 +72,7 @@ Return JSON only, an array of entries matching `schema.json` → `inventoryEntry
 {
   "name": "পিনাক-৬ লঞ্চডুবি অধিকার প্রথম আলো প্রথম পাতা ৬ আগস্ট ২০১৪",
   "link": "https://www.prothomalo.com/",
-  "page": "প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ১ — অধিকার যাচাই",
+  "page": "প্রথম আলো, ৬ আগস্ট ২০১৪, পাতা ১, অধিকার যাচাই",
   "category": "rights_licence",
   "status": "needs_permission",
   "rights": "needs_permission",

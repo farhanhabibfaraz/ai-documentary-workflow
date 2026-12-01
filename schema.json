@@ -185,6 +185,6 @@
     "film_brief",
     "inventory"
   ],
-  "title": "AI Documentary Workflow — output schema",
+  "title": "AI Documentary Workflow, output schema",
   "type": "object"
 }

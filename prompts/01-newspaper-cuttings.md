@@ -1,6 +1,6 @@
-# 01 — Newspaper / Print Cuttings
+# 01, Newspaper / Print Cuttings
 
-**Asset type:** `newspaper_cuttings` | **Priority: HIGHEST — indispensable**
+**Asset type:** `newspaper_cuttings` | **Priority: HIGHEST, indispensable**
 
 ## Role
 
@@ -24,7 +24,7 @@ Find, read, and log every newspaper cutting and e-paper page about `{{topic}}` i
 - Search Google Images extensively for printed newspaper photos.
 - Bengali filenames, clearly renamed, details in the name. No `.JPG` / `.PDF` extension in the Name column.
 - Inventory columns in order: Name | Link | Page | Category | Status.
-- Every entry needs a rights status. Newspaper content is copyrighted — mark `needs_permission` unless the paper is public domain or permission was granted.
+- Every entry needs a rights status. Newspaper content is copyrighted, mark `needs_permission` unless the paper is public domain or permission was granted.
 - If a paper cannot be obtained, log it as `missing` / `not_found` with the attempts recorded. Never invent a cutting.
 
 ### Search queries

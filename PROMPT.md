@@ -1,6 +1,6 @@
-# Universal Prompt — AI Documentary Workflow
+# Universal Prompt, AI Documentary Workflow
 
-> Copy this whole file and paste it into any LLM — ChatGPT, Claude, Gemini, Muse, Llama. Fill in only the three variables at the top. Nothing else needs to change.
+> Copy this whole file and paste it into any LLM, ChatGPT, Claude, Gemini, Muse, Llama. Fill in only the three variables at the top. Nothing else needs to change.
 
 ---
 
@@ -33,7 +33,7 @@ Make a documentary film about `{{topic}}` (`{{date_range}}`, in `{{language}}`),
 ## Context
 
 - This is a real event. Every claim must trace to a named source.
-- Paper cuttings are the most vital asset. Printed newspaper photos are indispensable — search Google Images extensively for them. Missing videos are acceptable. Missing newspaper photos are not.
+- Paper cuttings are the most vital asset. Printed newspaper photos are indispensable, search Google Images extensively for them. Missing videos are acceptable. Missing newspaper photos are not.
 - The film is Vox-style and evidence-driven. The voiceover is a mature deep male voice, Dhaka Bangladeshi Bangla accent, grave/investigative, 180–190 words per minute, no newsreader/audiobook delivery.
 - Assets are organised into 4 folders per film: Newspaper Cuttings, Images, Videos, Research and Documents. Filenames are in Bengali, clearly renamed.
 
@@ -68,7 +68,7 @@ Return JSON only, in this shape:
     {
       "name": "Bengali filename, no .JPG/.PDF extension",
       "link": "https://source-url.example",
-      "page": "Exact page, minute:second, or location — never blank",
+      "page": "Exact page, minute:second, or location, never blank",
       "category": "newspaper_cuttings",
       "status": "found",
       "rights": "public_domain",
@@ -86,7 +86,7 @@ Return JSON only, in this shape:
 
 ## Examples
 
-Golden example — a generic newspaper cutting. Imitate this pattern exactly (swap in your own topic, source and page):
+Golden example, a generic newspaper cutting. Imitate this pattern exactly (swap in your own topic, source and page):
 
 ```json
 {
@@ -107,7 +107,7 @@ Before returning, check your own output. If any item fails, fix it first:
 - [ ] Output is JSON only, in the shape above.
 - [ ] Every entry has a Bengali `name` with no file extension.
 - [ ] Every entry has a `link`.
-- [ ] Every entry has a `page` — exact page, minute:second, or location. Never blank.
+- [ ] Every entry has a `page`, exact page, minute:second, or location. Never blank.
 - [ ] Every entry has a `category` from the enum above.
 - [ ] Every entry has a `status` from the enum above.
 - [ ] Every entry has a `rights` status.
@@ -115,13 +115,13 @@ Before returning, check your own output. If any item fails, fix it first:
 - [ ] AI reconstruction entries are labelled ILLUSTRATION, NOT evidence.
 - [ ] No invented facts, dates, numbers, or quotations.
 
-## Phases (summary — follow them in order)
+## Phases (summary, follow them in order)
 
-0. **Intake** — confirm topic, date_range, language.
-1. **Research** — timeline and key facts from named sources only.
-2. **Asset search** — all 12 types, newspaper cuttings first and most intensely.
-3. **Master inventory** — Name | Link | Page | Category | Status.
-4. **Story and script** — Vox-style, evidence-driven, every scene cites an inventory entry.
-5. **Bengali voiceover + TTS prompt** — mature deep male, Dhaka Bangla, grave/investigative, 180–190 WPM.
-6. **Edit checklist** — every narration line has a visual; AI material labelled; credits complete.
-7. **Organise** — 4 Drive folders: Newspaper Cuttings, Images, Videos, Research and Documents.
+0. **Intake**, confirm topic, date_range, language.
+1. **Research**, timeline and key facts from named sources only.
+2. **Asset search**, all 12 types, newspaper cuttings first and most intensely.
+3. **Master inventory**, Name | Link | Page | Category | Status.
+4. **Story and script**, Vox-style, evidence-driven, every scene cites an inventory entry.
+5. **Bengali voiceover + TTS prompt**, mature deep male, Dhaka Bangla, grave/investigative, 180–190 WPM.
+6. **Edit checklist**, every narration line has a visual; AI material labelled; credits complete.
+7. **Organise**, 4 Drive folders: Newspaper Cuttings, Images, Videos, Research and Documents.

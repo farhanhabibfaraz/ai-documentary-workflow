@@ -1,4 +1,4 @@
-# 05 — Documents
+# 05, Documents
 
 **Asset type:** `documents` | **Priority: High**
 
@@ -8,7 +8,7 @@ You are a documentary research assistant. You collect official documents for a d
 
 ## Task
 
-Find, read, and log every relevant official document about `{{topic}}` in `{{date_range}}` — government reports, inquiry commission reports, court records, FIRs, RTI replies, and company records.
+Find, read, and log every relevant official document about `{{topic}}` in `{{date_range}}`, government reports, inquiry commission reports, court records, FIRs, RTI replies, and company records.
 
 ## Context
 

@@ -9,67 +9,67 @@
     {
       "id": "02",
       "key": "photos",
-      "name_en": "Photos — archival, press, amateur, satellite, present-day location",
+      "name_en": "Photos, archival, press, amateur, satellite, present-day location",
       "priority": "high"
     },
     {
       "id": "03",
       "key": "video",
-      "name_en": "Video — archival, TV news, amateur mobile, CCTV, drone, YouTube/Facebook",
+      "name_en": "Video, archival, TV news, amateur mobile, CCTV, drone, YouTube/Facebook",
       "priority": "high"
     },
     {
       "id": "04",
       "key": "audio",
-      "name_en": "Audio — radio, interview recording, phone call, ambient",
+      "name_en": "Audio, radio, interview recording, phone call, ambient",
       "priority": "medium"
     },
     {
       "id": "05",
       "key": "documents",
-      "name_en": "Documents — govt report, inquiry commission, court, FIR, RTI, company record",
+      "name_en": "Documents, govt report, inquiry commission, court, FIR, RTI, company record",
       "priority": "high"
     },
     {
       "id": "06",
       "key": "digital_social",
-      "name_en": "Digital / social — Facebook, X, TikTok, blog, forum, comments (with screenshot)",
+      "name_en": "Digital / social, Facebook, X, TikTok, blog, forum, comments (with screenshot)",
       "priority": "medium"
     },
     {
       "id": "07",
       "key": "data_maps_charts",
-      "name_en": "Data / maps / charts — statistics, maps, timelines, graphs, with source",
+      "name_en": "Data / maps / charts, statistics, maps, timelines, graphs, with source",
       "priority": "medium"
     },
     {
       "id": "08",
       "key": "testimony",
-      "name_en": "Testimony — eyewitness, expert, family interview (transcript)",
+      "name_en": "Testimony, eyewitness, expert, family interview (transcript)",
       "priority": "high"
     },
     {
       "id": "09",
       "key": "books_research",
-      "name_en": "Books / research — books, journals, thesis, academic papers",
+      "name_en": "Books / research, books, journals, thesis, academic papers",
       "priority": "medium"
     },
     {
       "id": "10",
       "key": "ai_reconstruction",
-      "name_en": "AI reconstruction — AI image/video, map animation, 3D (ILLUSTRATION, NOT evidence)",
+      "name_en": "AI reconstruction, AI image/video, map animation, 3D (ILLUSTRATION, NOT evidence)",
       "priority": "medium"
     },
     {
       "id": "11",
       "key": "music_sound",
-      "name_en": "Music / sound — score, ambient, theme",
+      "name_en": "Music / sound, score, ambient, theme",
       "priority": "medium"
     },
     {
       "id": "12",
       "key": "rights_licence",
-      "name_en": "Rights / licence — licence, permission, credit, fair-use log for EVERY asset",
+      "name_en": "Rights / licence, licence, permission, credit, fair-use log for EVERY asset",
       "priority": "required"
     }
   ],
@@ -126,7 +126,7 @@
     ]
   },
   "meta": {
-    "author": "Farhan Habib Faraz — Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer",
+    "author": "Farhan Habib Faraz, Senior Prompt Engineer, Prompt Team Lead at Powerin AI, Generative AI Trainer",
     "date": "2026-12-01",
     "description": "Model-agnostic Master Kit to make a documentary film from research to final cut in any LLM. Plain Markdown + JSON only. No model-specific syntax.",
     "licence": "MIT",
@@ -282,7 +282,7 @@
     "Output is JSON matching schema.json. No free text as the main output.",
     "Every entry has a Bengali name with no .JPG/.PDF extension.",
     "Every entry has a link (URL, or an exact source reference if no URL exists).",
-    "Every entry has a page — exact page, minute:second, or location. Never blank, never 'see PDF'.",
+    "Every entry has a page, exact page, minute:second, or location. Never blank, never 'see PDF'.",
     "Every entry has a category from the 12-type enum.",
     "Every entry has a status from the status enum.",
     "Every entry has a rights status. Unknown rights are marked needs_permission, never left blank.",

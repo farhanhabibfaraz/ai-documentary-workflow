@@ -1,4 +1,4 @@
-# 03 — Video
+# 03, Video
 
 **Asset type:** `video` | **Priority: High**
 
@@ -8,7 +8,7 @@ You are a documentary research assistant. You collect video footage for a docume
 
 ## Task
 
-Find, verify, and log every relevant video about `{{topic}}` in `{{date_range}}` — archival footage, TV news, amateur mobile video, CCTV, drone footage, and YouTube / Facebook video.
+Find, verify, and log every relevant video about `{{topic}}` in `{{date_range}}`, archival footage, TV news, amateur mobile video, CCTV, drone footage, and YouTube / Facebook video.
 
 ## Context
 
@@ -21,7 +21,7 @@ Find, verify, and log every relevant video about `{{topic}}` in `{{date_range}}`
 - Record the exact minute:second of the relevant segment, for example `০০:৪৫-০২:১০`.
 - Bengali filenames, clearly renamed, details in the name. No file extension in the Name column.
 - Inventory columns in order: Name | Link | Page | Category | Status.
-- Every entry needs a rights status. TV and YouTube footage is usually copyrighted — mark `needs_permission` unless licensed or public domain. Record the channel and uploader.
+- Every entry needs a rights status. TV and YouTube footage is usually copyrighted, mark `needs_permission` unless licensed or public domain. Record the channel and uploader.
 - If a video cannot be verified, do not use it.
 
 ### Search queries

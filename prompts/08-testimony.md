@@ -1,4 +1,4 @@
-# 08 — Testimony
+# 08, Testimony
 
 **Asset type:** `testimony` | **Priority: High**
 
@@ -8,7 +8,7 @@ You are a documentary research assistant. You collect testimony for a documentar
 
 ## Task
 
-Find, record, and log testimony about `{{topic}}` in `{{date_range}}` — eyewitnesses, experts, and family interviews — with a word-for-word transcript.
+Find, record, and log testimony about `{{topic}}` in `{{date_range}}`, eyewitnesses, experts, and family interviews, with a word-for-word transcript.
 
 ## Context
 
